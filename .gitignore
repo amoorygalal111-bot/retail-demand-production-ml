@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+transactions.csv
+transactions_sales_only.csv
+customers.csv
